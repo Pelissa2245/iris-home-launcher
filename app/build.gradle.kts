@@ -7,7 +7,7 @@ kotlin { compilerOptions { jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarg
 android {
     namespace = "tv.calmglass.launcher"
     compileSdk = 36
-    defaultConfig { applicationId = "tv.calmglass.launcher"; minSdk = 28; targetSdk = 34; versionCode = 26; versionName = "1.6.8" }
+    defaultConfig { applicationId = "tv.calmglass.launcher"; minSdk = 28; targetSdk = 34; versionCode = 27; versionName = "1.7.0" }
     buildTypes {
         release {
             isMinifyEnabled = true
@@ -26,5 +26,6 @@ dependencies {
     implementation("androidx.compose.ui:ui-graphics")
     implementation("androidx.compose.foundation:foundation")
     implementation("androidx.compose.material3:material3")
+    implementation("androidx.documentfile:documentfile:1.0.1")
     testImplementation("junit:junit:4.13.2")
 }
