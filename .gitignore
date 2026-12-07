@@ -1,0 +1,7 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+outputs/
+work/
+app/src/main/assets/wallpapers/*.jpg
